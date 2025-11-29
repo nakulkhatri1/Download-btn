@@ -1,0 +1,54 @@
+*{
+margin: 0%;
+padding: 0%;
+box-sizing: border-box;
+}
+html,body{
+width: 100%;
+height: 100%;
+background-color:#000;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.card{
+    height: 200px;
+    width: 300px;
+    background-color: rgb(76, 217, 220);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-around;
+    align-items: center;
+}
+.outer{
+    top: 20px;
+    position: relative;
+    background-color: whitesmoke;
+    height: 15px;
+    width: 90%;
+    border-radius: 10px;
+}
+.inner{
+    background-color: green;
+    height:15px ;
+    width: 0%;
+    border-radius: 10px;
+}
+.info{
+    display: flex;
+    align-items: center;
+    gap: 80px;
+}
+button{
+    padding: 10px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: whitesmoke;
+}
+.info h1{
+    font-size: 30px;
+}
+button:active{
+    scale: 1.01;
+}
